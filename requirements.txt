@@ -1,0 +1,9 @@
+streamlit
+groq
+langchain
+langchain-chroma
+langchain-community
+langchain-text-splitters
+chromadb
+pymupdf
+sentence-transformers
